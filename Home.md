@@ -1,6 +1,6 @@
 # USGS Visualization Portal
 
-The USGS Visualization Portal is a tool for analyzing the collective myriad of data that is available to the USGS. While there are existing visualization tools available online for the USGS (through ArcGIS and other services), the goal of this app was to make a potential one-stop-shop where the variety of existing data could be visualized on a single platform. The intention is to give the users a means by which they could interact with multiple data sets and types and discover/explore the intricacies that arise when working with multiple, complex data layers together.
+The USGS Visualization Portal is a tool for analyzing the collective myriad of data that is made available by the US Geological Survey. While there are existing visualization tools available online for the USGS (through ArcGIS Online for Organizations and other services), the goal of this app was to make a potential one-stop-shop where the variety of existing data could be visualized on a single platform. The intention is to give the users a means by which they could interact with multiple data sets and types and discover/explore the intricacies that arise when working with multiple, complex data layers together.
 
 So far, the development of this integrative data visualization platform has been done in Javascript 1.7 with standard HTML, and it has made use of CDNs in order to access items like jquery, bootstrap (bootstraptoggle.com), and data tables (datatables.net) to benefit from existing sources that have specific, favorable functionalities or aesthetics.
 
